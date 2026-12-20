@@ -24,7 +24,7 @@ KgToLbs('10kg');
 KgToLbs(10);
 function greet(name) {
     if (name)
-        console.log(name.toUpperCase);
+        console.log(name.toUpperCase());
     else
         console.log('Hola!');
 }
