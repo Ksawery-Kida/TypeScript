@@ -1,9 +1,10 @@
 {
-  "name": "typescript",
+  "name": "typescript-exercises",
   "version": "1.0.0",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist"
   },
   "repository": {
     "type": "git",
@@ -12,13 +13,13 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "types": "./index.d.ts",
   "bugs": {
     "url": "https://github.com/Ksawery-Kida/TypeScript/issues"
   },
   "homepage": "https://github.com/Ksawery-Kida/TypeScript#readme",
-  "description": "",
+  "description": "TypeScript learning exercises",
   "devDependencies": {
     "@types/node": "^26.6.12"
-  }
+  },
+  "private": true
 }
