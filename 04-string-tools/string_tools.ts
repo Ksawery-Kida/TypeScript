@@ -1,4 +1,26 @@
-// Task 4: string tools
-// 1) reverseWords(text): "ala ma kota" -> "kota ma ala"
-// 2) isPalindrome(text): "Kajak" -> true (ignore upper/lower case)
+function reverseWords(text: string): string { 
+    const words = text.split(" ");
+    words.reverse();
+    return words.join(" ");
+}
 
+
+function  isPalindrome(text: string): boolean { 
+    const s = text.toLowerCase()
+    let a = 0;
+    let b = s.length - 1;
+
+    while (a < b) { 
+        if (s[a] !== s[b]) { 
+            return false
+        }
+        a += 1
+        b += 1 
+    }
+return true
+}
+
+
+console.log(reverseWords("ala ma kota"));   // kota ma ala
+console.log(isPalindrome("Kajak"));         // true
+console.log(isPalindrome("kot"));           // false
