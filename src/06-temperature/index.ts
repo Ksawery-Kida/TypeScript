@@ -8,8 +8,7 @@ function toFahrenheit(c: number): number {
 function printTable(): void {
     for (let c = 0; c <= 100; c += 10) {
         const f = toFahrenheit(c);    
-        
-console.log(`${c}°C = ${f.toFixed(1)}°F`);   
+        console.log(`${c}°C = ${f.toFixed(1)}°F`);   
     }
 }
 
